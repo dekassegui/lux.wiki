@@ -12,7 +12,7 @@ Satisfeitos os pré-requisitos, basta baixar o pacote do projeto e extrair seu c
 
 `C:\xampp\htdocs\lux`
 
-Finalmente, para acessar as páginas (UIs) do LUX, digite na barra de endereços do navegador:
+Finalmente, digite o endereço de alguma página (UI) do LUX na barra de endereços do navegador, por exemplo:
 
 `http://localhost/lux/atendimento.html`
 

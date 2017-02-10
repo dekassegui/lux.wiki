@@ -20,6 +20,8 @@ Finalmente, digite o endereço de alguma página (UI) do LUX na barra de endere�
 
 ou qualquer arquivo com extensão `.html` correspondente a alguma UI do LUX.
 
+<img src="https://github.com/dekassegui/lux/blob/dekassegui-raw/atendimento.png" alt="UI de atendimento" width="640" height="466" title="visualização da UI de atendimento">
+
 Nota: Recomendamos que adicione os endereços das páginas aos _favoritos_ do seu navegador.
 
 ### Instalação no Linux

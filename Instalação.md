@@ -22,9 +22,9 @@ ou qualquer arquivo com extensão `.html` correspondente a alguma UI do LUX.
 
 Nota: Recomendamos que adicione os endereços das páginas aos _favoritos_ do seu navegador.
 
-### Especial: instalação no Linux
+### Instalação no Linux
 
-* Baixe e instale os pacotes do aplicativo servidor HTTPD + PHP diretamente do repositório da tua distribuição e configure o servidor se necessário.
+* Baixe e instale os pacotes do aplicativo servidor HTTPD + PHP + PDO SQLite diretamente do repositório da tua distribuição e configure o servidor se necessário.
 * Use **link simbólico** do diretório do LUX no _DocumetRoot_ declarado na configuração do aplicativo servidor, por exemplo:  
 `ln -s ~/diretorio_LUX/ /var/www/lux/`
 * Modifique o **owner** do subdiretório **_datum/_** do LUX:  

@@ -5,9 +5,7 @@ Daí, a iniciativa de materializar a concepção de _**Aguinaldo Antonietto**_, 
 O projeto é bem recente, está em pleno desenvolvimento, mas já funciona como planejado e há recursos que surpreenderão os usuários:
 * interfaces tão intuitivas quanto possível
 * configuração conforme dias de atividade da biblioteca e feriados
-* pesquisa de texto baseada na similaridade de palavras
-* pesquisa de texto baseada na fonética de palavras
-* pesquisa de texto por expressões regulares
+* pesquisa de texto baseada na similaridade fonética de palavras, expressões regulares, etc.
 
 e outros recursos virão na medida do possível.
 

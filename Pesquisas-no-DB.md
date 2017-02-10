@@ -45,4 +45,4 @@ Negação lógica de expressão que deve ser declarado antes dos demais operador
 
 ### Operadores lógicos binários
 
-Para pesquisar registro(s) comparando valor da coluna e argumento, com um dos operadores: < <= == >= > != <> === !== com valor default == se nenhum operando for declarado.
+Para pesquisar registro(s) comparando valor da coluna e argumento, com um dos operadores: < <= == >= > != <> === !== com valor default == se nenhum operador for declarado.

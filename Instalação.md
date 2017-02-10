@@ -32,4 +32,6 @@ Nota: Recomendamos que adicione os endereços das páginas aos _favoritos_ do se
 * Modifique o **owner** dos arquivos do DB, armazenados em **_datum/_**:  
 `sudo chown www-data:seu_username datum/*.sqlite`
 
-Se o teu servidor HTTPD não for o **_Apache_**, consulte o manual do aplicativo para garantir que os módulos do PHP estarão disponíveis a tempo de execução. O **_LighTTPD_** por exemplo, precisa de configuração explícita desses módulos, portanto siga a recomendação.
+As recomendações acima não são exclusivas para o LUX e valem para qualquer web-app com funcionamento local.
+
+Se o teu servidor HTTPD não for o **_Apache_**, consulte o manual do aplicativo para garantir que os módulos do PHP estarão disponíveis a tempo de atendimento. O **_LighTTPD_** por exemplo, precisa de configuração explícita desses módulos, portanto siga a recomendação.

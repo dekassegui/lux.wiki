@@ -28,7 +28,7 @@ Nota: Recomendamos que adicione os endereços das páginas aos _favoritos_ do se
 
 * Baixe e instale os pacotes do aplicativo servidor HTTPD + PHP + PDO SQLite diretamente do repositório da tua distribuição e configure o servidor se necessário.
 * Use **link simbólico** do diretório do LUX no _DocumetRoot_ declarado na configuração do aplicativo servidor, por exemplo:  
-`ln -s ~/diretorio_LUX/ /var/www/lux/`
+`sudo ln -s ~/diretorio_LUX/ /var/www/lux/`
 * Modifique o **owner** do subdiretório **_datum/_** do LUX:  
 `sudo chown www-data:seu_username datum`
 * Modifique o **owner** dos arquivos do DB, armazenados em **_datum/_**:  

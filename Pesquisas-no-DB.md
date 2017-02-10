@@ -2,7 +2,7 @@
 
 ## Lista de operadores nas pesquisas
 
-_Todos os operadores estão disponíveis em todas as colunas de todas as tabelas do DB.e as restrições montadas para cada coluna são combinadas via **AND** (conector lógico)._
+_Todos os operadores estão disponíveis em todas as colunas de todas as tabelas do DB e as restrições montadas para cada coluna são combinadas via_ **AND** _(conector lógico)._
 
 ### **REGEX** [**REGEXP** | **MATCH** | **MATCHES**]
 
@@ -29,7 +29,7 @@ Observação: Este operador é indiferente ao uso de letras maiúsculas e minús
 
 ### **IN**
 
-Para pesquisar registros cujo valor da coluna faz parte da lista de palavras seguintes ao operador.
+Para pesquisar registros cujo valor da coluna faz parte da lista implícita de palavras seguintes ao operador.
 
 ### **NULL** [**ISNULL**], **NOTNULL**
 
@@ -42,3 +42,7 @@ Operador equivalente ao **==** que sempre retorna valor lógico, mesmo que um do
 ### **NOT**
 
 Negação lógica de expressão que deve ser declarado antes dos demais operadores.
+
+### Operadores lógicos binários
+
+Para pesquisar registro(s) comparando valor da coluna e argumento, com um dos operadores: < <= == >= > != <> === !== com valor default == se nenhum operando for declarado.

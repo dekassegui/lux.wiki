@@ -8,6 +8,8 @@
 
 Sugestão: Instale o [XAMPP](https://sourceforge.net/projects/xampp/)
 
+## Instalação de facto
+
 Satisfeitos os pré-requisitos, basta baixar o pacote do projeto e extrair seu conteúdo num subdiretório do diretório raiz (_para atendimento local_) do servidor HTTPD. Por exemplo, se usa o XAMPP sob Windows, então extraia o conteúdo do pacote baixado em:
 
 `C:\xampp\htdocs\lux`
@@ -19,3 +21,15 @@ Finalmente, digite o endereço de alguma página (UI) do LUX na barra de endere�
 ou qualquer arquivo com extensão `.html` correspondente a alguma UI do LUX.
 
 Nota: Recomendamos que adicione os endereços das páginas aos _favoritos_ do seu navegador.
+
+### Especial: instalação no Linux
+
+* Baixe e instale os pacotes do aplicativo servidor HTTPD + PHP diretamente do repositório da tua distribuição e configure o servidor se necessário.
+* Use **link simbólico** do diretório do LUX no _DocumetRoot_ declarado na configuração do aplicativo servidor, por exemplo:  
+`ln -s ~/diretorio_LUX/ /var/www/lux/`
+* Modifique o **owner** do subdiretório **_datum/_** do LUX:  
+`sudo chown www-data:seu_username datum`
+* Modifique o **owner** dos arquivos do DB, armazenados em **_datum/_**:  
+`sudo chown www-data:seu_username datum/*.sqlite`
+
+Se o teu servidor HTTPD não for o **_Apache_**, consulte o manual do aplicativo para garantir que os módulos do PHP estarão disponíveis a tempo de execução. O **_LighTTPD_** por exemplo, precisa de configuração explícita desses módulos, portanto siga a recomendação.

@@ -12,13 +12,13 @@ Sugestão: Instale o [XAMPP](https://sourceforge.net/projects/xampp/)
 
 Satisfeitos os pré-requisitos, basta baixar o pacote do projeto e extrair seu conteúdo num subdiretório do diretório raiz (_para atendimento local_) do servidor HTTPD. Por exemplo, se usa o XAMPP sob Windows, então extraia o conteúdo do pacote baixado em:
 
-`C:\xampp\htdocs\lux`
+**`C:\xampp\htdocs\lux`**
 
 Finalmente, digite o endereço de alguma página (UI) do LUX na barra de endereços do navegador, por exemplo:
 
-`http://localhost/lux/atendimento.html`
+**`http://localhost/lux/atendimento.html`**
 
-ou qualquer arquivo com extensão `.html` correspondente a alguma UI do LUX.
+ou qualquer arquivo com extensão **`.html`** correspondente a alguma UI do LUX.
 
 <img src="https://github.com/dekassegui/lux/blob/dekassegui-raw/atendimento.png" alt="UI de atendimento" width="640" height="466" title="visualização da UI de atendimento">
 
@@ -27,13 +27,13 @@ Nota: Recomendamos que adicione os endereços das páginas aos _favoritos_ do se
 ### Instalação no Linux
 
 1. Baixe e instale os pacotes do aplicativo servidor HTTPD + PHP + PDO SQLite diretamente do repositório da tua distribuição e configure o servidor se necessário. Para instalar o Apache e PHP no Debian ou Ubuntu por exemplo:  
-`sudo apt-get install apache2 php5`
+**`sudo apt-get install apache2 php5`**
 2. Crie **link simbólico** do diretório do LUX no _DocumetRoot_ declarado na configuração do aplicativo servidor, por exemplo:  
-`sudo ln -s ~/diretorio_LUX/ /var/www/lux/`
+**`sudo ln -s ~/diretorio_LUX/ /var/www/lux/`**
 3. Modifique o **owner** do subdiretório **_datum/_** do LUX:  
-`sudo chown www-data:seu_username datum`
+**`sudo chown www-data:seu_username datum`**
 4. Modifique o **owner** dos arquivos do DB, armazenados em **_datum/_** :  
-`sudo chown www-data:seu_username datum/*.sqlite`
+**`sudo chown www-data:seu_username datum/*.sqlite`**
 
 As recomendações acima não são exclusivas para o LUX e valem para qualquer web-app com funcionamento local.
 

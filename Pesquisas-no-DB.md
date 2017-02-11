@@ -4,15 +4,27 @@
 
 _Todos os operadores estão disponíveis em todas as colunas de todas as tabelas do DB e as restrições montadas para cada coluna são combinadas via_ `AND` _(conector lógico)._
 
-### **REGEX** [**REGEXP** | **MATCH** | **MATCHES**]
+### **REGEX** [**REGEXP** | **MATCH** | **MATCHES** | **IREGEX** | **IREGEXP** | **IMATCH** | **IMATCHES**]
 
 Para pesquisar registros cujos valores da(s) coluna(s) seguem um padrão <span title="Perl Compatible Regular Expression"><u>PCRE</u></span> arbitrário. Quando o operador for prefixado pelo caractere **I**, realizará o mesmo procedimento ignorando o uso de maiúsculas e minúsculas nos valores das colunas pesquisadas.  
 Este operador somente está disponível nas interfaces, pois usa a função **_preg_match_** nativa do PHP, documentada em <a href="http://php.net/manual/pt_BR/book.pcre.php">Expressões Regulares Compatíveis com Perl no PHP</a>.
+
+Exemplos de uso:
+
+  `REGEX .+Mirame[sz].+`  _procura frases contendo **Mirames** ou **Miramez** entre outras palavras_
+
+  `MATCH ^O Livro` _procura frases iniciadas por **O Livro**_
 
 ### **SONAT**
 
 Para pesquisar registros cujos valores da(s) coluna(s), i.e.; palavras componentes, são **semelhantes foneticamente** a alguma palavra componente de frase procurada e quando houver mais de uma, todas as palavras procuradas devem ter uma semelhante entre as palavras da coluna pesquisada.  
 Este operador usa a função <a href="https://en.wikipedia.org/wiki/Metaphone">METAPHONE</a> adaptada para o idioma nacional e somente está disponível nas interfaces.
+
+Exemplos de uso:
+
+  `SONAT alan cardequi`  _procura frases contendo palavras que soam semelhante a **alan cardequi** (Allan Kardec)_
+
+  `SONAT joana angelis`  _procura frases contendo palavras que soam semelhante a **joana angelis** (Joana de Ângelis)_
 
 ### **SONDX**
 
@@ -22,27 +34,51 @@ Como o anterior, porém usando a função <a href="https://en.wikipedia.org/wiki
 
 Para pesquisar registros cujos valores da(s) coluna(s) seguem um padrão <a href="https://pt.wikipedia.org/wiki/Glob_(programa%C3%A7%C3%A3o)">GLOB</a> arbitrário ou alternativamente, apenas o padrão procurado, usando wildcards característicos `[* ?]` e classes de caracteres.
 
+Exemplos de uso:
+
+  `GLOB *Mirame[sz]*`  _procura frases contendo **Miramez** ou **Mirames** em qualquer posição_
+
+  `*Mirame[sz]*`  _equivalente a anterior, usando o operador implicitamente_
+
 ### **LIKE**
 
 Para pesquisar registros cujos valores da(s) coluna(s) seguem um padrão <a href="http://www.w3resource.com/sql/wildcards-like-operator/wildcards-like-operator.php">LIKE</a> arbitrário ou alternativamente, apenas o padrão procurado, usando wildcards característicos `[% _]`.  
 Observação: Este operador é indiferente ao uso de letras maiúsculas e minúsculas.
 
+Exemplos de uso:
+
+  `LIKE %Mirames%`  _procura frases contendo **Mirames** em qualquer posição_
+
+  `%Mirames%`  _equivalente a anterior, usando o operador implicitamente_
+
 ### **IN**
 
-Para pesquisar registros cujo valor da coluna faz parte da lista implícita de palavras seguintes ao operador.
+Para pesquisar registros cujo valor da coluna faz parte da lista implícita de palavras seguintes ao operador, por exemplo:  
+
+  `IN Allan, Chico, Divaldo, André`
 
 ### **NULL** [**ISNULL**], **NOTNULL**
 
-Para pesquisar registros cujo "conteúdo" da coluna é **nulo** ou **não nulo**.
+Para pesquisar registros cujo "conteúdo" da coluna é **nulo** ou **não nulo**, observado que:
+* **nulo** não equivale a **sequência de 1+ espaços em branco**.
+* **nulo** é <u>ausência de conteúdo</u>, o vazio no sentido de: <u>coluna não preenchida</u>.
 
 ### IS
 
-Operador equivalente ao `==` que sempre retorna valor lógico, mesmo que um dos operandos seja NULL.
+Operador equivalente ao `==` que sempre retorna valor lógico, mesmo que um dos operandos seja NULL, por exemplo:  
+
+  `IS romance`
 
 ### **NOT**
 
-Negação lógica de expressão que deve ser declarado antes dos demais operadores.
+Negação lógica de expressão que deve ser declarado antes dos demais operadores, por exemplo:  
+
+  `NOT IS romance`
 
 ### Operadores lógicos binários
 
-Para pesquisar registro(s) comparando valor da coluna e argumento, com um dos operadores: `< <= == >= > != <> === !==` com valor default `==` se nenhum operador for declarado.
+Para pesquisar registro(s) comparando valor da coluna e argumento, com um dos operadores: `< <= == >= > != <> === !==` com valor default `==` se nenhum operador for declarado, por exemplo:  
+
+  `== Chico Xavier`
+
+  `!= Allan Kardec`

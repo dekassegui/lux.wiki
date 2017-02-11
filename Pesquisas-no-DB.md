@@ -2,8 +2,6 @@
 
 ## Lista de operadores nas pesquisas
 
-_Todos os operadores estão disponíveis em todas as colunas de todas as tabelas do DB e as restrições montadas para cada coluna são combinadas via_ `AND` _(conector lógico)._
-
 ### **REGEX** [**REGEXP** | **MATCH** | **MATCHES** | **IREGEX** | **IREGEXP** | **IMATCH** | **IMATCHES**]
 
 Para pesquisar registros cujos valores da(s) coluna(s) seguem um padrão <span title="Perl Compatible Regular Expression"><u>PCRE</u></span> arbitrário. Quando o operador for prefixado pelo caractere **I**, realizará o mesmo procedimento ignorando o uso de maiúsculas e minúsculas nos valores das colunas pesquisadas.  
@@ -11,9 +9,9 @@ Este operador somente está disponível nas interfaces, pois usa a função **_p
 
 Exemplos de uso:
 
-  `REGEX .+Mirame[sz].+`  _procura frases contendo **Mirames** ou **Miramez** entre outras palavras_
+  **`REGEX .+Mirame[sz].+`**  _procura frases contendo **Mirames** ou **Miramez** entre outras palavras_
 
-  `MATCH ^O Livro` _procura frases iniciadas por **O Livro**_
+  **`MATCH ^O Livro`** _procura frases iniciadas por **O Livro**_
 
 ### **SONAT**
 
@@ -22,9 +20,9 @@ Este operador usa a função <a href="https://en.wikipedia.org/wiki/Metaphone">M
 
 Exemplos de uso:
 
-  `SONAT alan cardequi`  _procura frases contendo palavras que soam semelhante a **alan cardequi** (Allan Kardec)_
+  **`SONAT alan cardequi`**  _procura frases contendo palavras que soam semelhante a **alan cardequi** (Allan Kardec)_
 
-  `SONAT joana angelis`  _procura frases contendo palavras que soam semelhante a **joana angelis** (Joana de Ângelis)_
+  **`SONAT joana angelis`**  _procura frases contendo palavras que soam semelhante a **joana angelis** (Joana de Ângelis)_
 
 ### **SONDX**
 
@@ -36,9 +34,9 @@ Para pesquisar registros cujos valores da(s) coluna(s) seguem um padrão <a href
 
 Exemplos de uso:
 
-  `GLOB *Mirame[sz]*`  _procura frases contendo **Miramez** ou **Mirames** em qualquer posição_
+  **`GLOB *Mirame[sz]*`**  _procura frases contendo **Miramez** ou **Mirames** em qualquer posição_
 
-  `*Mirame[sz]*`  _equivalente a anterior, usando o operador implicitamente_
+  **`*Mirame[sz]*`**  _equivalente a anterior, usando o operador implicitamente_
 
 ### **LIKE**
 
@@ -47,15 +45,15 @@ Observação: Este operador é indiferente ao uso de letras maiúsculas e minús
 
 Exemplos de uso:
 
-  `LIKE %Mirames%`  _procura frases contendo **Mirames** em qualquer posição_
+  **`LIKE %Mirames%`**  _procura frases contendo **Mirames** em qualquer posição_
 
-  `%Mirames%`  _equivalente a anterior, usando o operador implicitamente_
+  **`%Mirames%`**  _equivalente a anterior, usando o operador implicitamente_
 
 ### **IN**
 
 Para pesquisar registros cujo valor da coluna faz parte da lista implícita de palavras seguintes ao operador, por exemplo:  
 
-  `IN Allan, Chico, Divaldo, André`
+  **`IN Allan, Chico, Divaldo, André`**
 
 ### **NULL** [**ISNULL**], **NOTNULL**
 
@@ -67,18 +65,26 @@ Para pesquisar registros cujo "conteúdo" da coluna é **nulo** ou **não nulo**
 
 Operador equivalente ao `==` que sempre retorna valor lógico, mesmo que um dos operandos seja NULL, por exemplo:  
 
-  `IS romance`
+  **`IS romance`**
 
 ### **NOT**
 
 Negação lógica de expressão que deve ser declarado antes dos demais operadores, por exemplo:  
 
-  `NOT IS romance`
+  **`NOT IS romance`**
 
 ### Operadores lógicos binários
 
 Para pesquisar registro(s) comparando valor da coluna e argumento, com um dos operadores: `< <= == >= > != <> === !==` com valor default `==` se nenhum operador for declarado, por exemplo:  
 
-  `== Chico Xavier`
+  **`== Chico Xavier`**  _procura registro cujo valor da coluna é exatamente igual a **Chico Xavier**_
 
-  `!= Allan Kardec`
+  **`!= Allan Kardec`**  _procura registro cujo valor da coluna <u>é diferente de</u> **Allan Kardec**_
+
+  **`> 31-12-2016`**  _procura registros cujo valor da coluna (alguma data) é posterior a 31 de dezembro de 2016_
+
+  **`<= 01-11-2016`**  _procura registros cujo valor da coluna (alguma data) é anterior (inclusive) a 1 de novembro de 2016_
+
+## Observações
+* Os nomes dos operadores estão grafados com letras maiúsculas, mas pode-se usar letras minúsculas e até misturar seu uso.
+* Todos os operadores estão disponíveis em todas as colunas de todas as tabelas do DB e as restrições montadas para cada coluna são combinadas via **`AND`** (conector lógico).

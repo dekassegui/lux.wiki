@@ -4,9 +4,9 @@ Daí, a iniciativa de materializar a concepção de _**Aguinaldo Antonietto**_, 
 
 O projeto é bem recente, está em pleno desenvolvimento, mas já funciona como planejado e há recursos que surpreenderão os usuários:
 * interfaces tão intuitivas quanto possível
-* configuração conforme dias de atividade da biblioteca e feriados
+* cálculo de datas conforme dias de atividade da biblioteca e feriados
 * pesquisa de texto baseada na similaridade fonética de palavras, expressões regulares, etc.
 
 e outros recursos virão na medida do possível.
 
-Seja paciente e aguarde novidades, pois "tudo que for possível será feito para o benefício de todos".
+Seja paciente, pois "tudo que for possível será feito para o benefício de todos".

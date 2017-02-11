@@ -26,12 +26,12 @@ Nota: Recomendamos que adicione os endereços das páginas aos _favoritos_ do se
 
 ### Instalação no Linux
 
-* Baixe e instale os pacotes do aplicativo servidor HTTPD + PHP + PDO SQLite diretamente do repositório da tua distribuição e configure o servidor se necessário.
-* Use **link simbólico** do diretório do LUX no _DocumetRoot_ declarado na configuração do aplicativo servidor, por exemplo:  
+1. Baixe e instale os pacotes do aplicativo servidor HTTPD + PHP + PDO SQLite diretamente do repositório da tua distribuição e configure o servidor se necessário.
+2. Use **link simbólico** do diretório do LUX no _DocumetRoot_ declarado na configuração do aplicativo servidor, por exemplo:  
 `sudo ln -s ~/diretorio_LUX/ /var/www/lux/`
-* Modifique o **owner** do subdiretório **_datum/_** do LUX:  
+3. Modifique o **owner** do subdiretório **_datum/_** do LUX:  
 `sudo chown www-data:seu_username datum`
-* Modifique o **owner** dos arquivos do DB, armazenados em **_datum/_**:  
+4. Modifique o **owner** dos arquivos do DB, armazenados em **_datum/_** :  
 `sudo chown www-data:seu_username datum/*.sqlite`
 
 As recomendações acima não são exclusivas para o LUX e valem para qualquer web-app com funcionamento local.

@@ -6,9 +6,7 @@ Pesquisar numa tabela do DB, de forma grosseira, nada mais é que:
 
 e cada uma das restrições é expressão no formato: COLUNA **`OPERADOR`** _VALOR_
 
-ou apenas _VALOR_ , que usa algum operador implícito.
-
-Caberá ao usuário final, apenas digitar o **`OPERADOR`** e _VALOR_ das restrições das colunas visadas.
+ou apenas _VALOR_ , com utilização de algum operador implícito, cabendo ao usuário final, apenas digitar o **`OPERADOR`** e _VALOR_ das restrições das colunas visadas.
 
 ## Lista de operadores nas pesquisas
 

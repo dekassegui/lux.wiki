@@ -2,6 +2,7 @@ Bem vindo ao wiki do **LUX**, projeto iniciado em 12 de novembro de 2016, com a 
 
 Daí, a iniciativa de materializar a concepção de _**Aguinaldo Antonietto**_, idealizador do software, Diretor Social do **Núcleo Assistencial Espírita "Maria de Nazaré"** e gestor da biblioteca **Pingo de Luz** dessa casa espírita.
 
+![interfaces do LUX](https://github.com/dekassegui/lux/raw/dekassegui-raw/lux-views.png)  
 O projeto é bem recente, está em pleno desenvolvimento, mas já funciona como planejado e há recursos que surpreenderão os usuários:
 * interfaces tão intuitivas quanto possível
 * cálculo de datas conforme dias de atividade da biblioteca e feriados

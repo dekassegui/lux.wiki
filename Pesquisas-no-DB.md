@@ -1,5 +1,15 @@
 # Pesquisas no DB
 
+Pesquisar numa tabela do DB, de forma grosseira, nada mais é que:
+
+> _**requisitar uma lista de registros da tabela pesquisada, que satisfazem restrições arbitrárias**_
+
+e cada uma das restrições é expressão no formato: COLUNA **`OPERADOR`** _VALOR_
+
+ou apenas _VALOR_ , que usa algum operador implícito.
+
+Caberá ao usuário final, apenas digitar o **`OPERADOR`** e _VALOR_ das restrições das colunas visadas.
+
 ## Lista de operadores nas pesquisas
 
 ### **REGEX** [**REGEXP** | **MATCH** | **MATCHES** | **IREGEX** | **IREGEXP** | **IMATCH** | **IMATCHES**]
@@ -30,7 +40,7 @@ Como o anterior, porém usando a função <a href="https://en.wikipedia.org/wiki
 
 ### **GLOB**
 
-Para pesquisar registros cujos valores da(s) coluna(s) seguem um padrão <a href="https://pt.wikipedia.org/wiki/Glob_(programa%C3%A7%C3%A3o)">GLOB</a> arbitrário ou alternativamente, apenas o padrão procurado, usando wildcards característicos `[* ?]` e classes de caracteres.
+Para pesquisar registros cujos valores da(s) coluna(s) seguem um padrão <a href="https://pt.wikipedia.org/wiki/Glob_(programa%C3%A7%C3%A3o)">GLOB</a> arbitrário ou alternativamente, apenas o padrão procurado, usando wildcards característicos **`[* ?]`** e classes de caracteres.
 
 Exemplos de uso:
 
@@ -40,7 +50,7 @@ Exemplos de uso:
 
 ### **LIKE**
 
-Para pesquisar registros cujos valores da(s) coluna(s) seguem um padrão <a href="http://www.w3resource.com/sql/wildcards-like-operator/wildcards-like-operator.php">LIKE</a> arbitrário ou alternativamente, apenas o padrão procurado, usando wildcards característicos `[% _]`.  
+Para pesquisar registros cujos valores da(s) coluna(s) seguem um padrão <a href="http://www.w3resource.com/sql/wildcards-like-operator/wildcards-like-operator.php">LIKE</a> arbitrário ou alternativamente, apenas o padrão procurado, usando wildcards característicos **`[% _]`**.  
 Observação: Este operador é indiferente ao uso de letras maiúsculas e minúsculas.
 
 Exemplos de uso:
@@ -63,7 +73,7 @@ Para pesquisar registros cujo "conteúdo" da coluna é **nulo** ou **não nulo**
 
 ### IS
 
-Operador equivalente ao `==` que sempre retorna valor lógico, mesmo que um dos operandos seja NULL, por exemplo:  
+Operador equivalente ao **`==`** que sempre retorna valor lógico, mesmo que um dos operandos seja **`NULL`**, por exemplo:  
 
   **`IS romance`**
 
@@ -75,7 +85,7 @@ Negação lógica de expressão que deve ser declarado antes dos demais operador
 
 ### Operadores lógicos binários
 
-Para pesquisar registro(s) comparando valor da coluna e argumento, com um dos operadores: `< <= == >= > != <> === !==` com valor default `==` se nenhum operador for declarado, por exemplo:  
+Para pesquisar registro(s) comparando valor da coluna e argumento, com um dos operadores: **`< <= == >= > != <> === !==`** com valor default **`==`** se nenhum operador for declarado, por exemplo:  
 
   **`== Chico Xavier`**  _procura registro cujo valor da coluna é exatamente igual a **Chico Xavier**_
 

@@ -5,13 +5,13 @@
 Esse registro, _que somente pode ser editado_, tem apenas três colunas:
 * **`pendências`**: número máximo de empréstimos concedidos a cada leitor,
 * **`prazo`**: número máximo de dias, _a priori_, para cada empréstimo concedido,
-* **`weekdays`**: **<u title="representação de conjunto ordenado num número inteiro">BITMASK</u>** dos dias da semana, _iniciada no domingo_, com atendimento ao público,
+* **`weekdays`**: **<u title="representação de conjunto ordenado como número inteiro">BITMASK</u>** dos dias da semana, _iniciada no domingo_, com atendimento ao público,
 
 que são convenientemente editadas via interface minimalista, também incumbente da validação.
 
 <img src="https://github.com/dekassegui/lux/blob/dekassegui-raw/config.png" alt="UI da configuração de empréstimos" width="350">
 
-As colunas **`prazo`** e **`weekdays`** tem influencia direta no cálculo da **`data limite de devolução`**, tal que:
+As colunas **`prazo`** e **`weekdays`** influem diretamente no cálculo da **`data limite de devolução`**, tal que:
 
 **`data limite de devolução = data de empréstimo + prazo`**
 

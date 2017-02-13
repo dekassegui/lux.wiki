@@ -4,7 +4,7 @@ Pesquisar numa tabela do DB, de forma grosseira, nada mais é que:
 
 > _**requisitar uma lista de registros da tabela pesquisada, que satisfazem restrições arbitrárias**_
 
-e cada uma das restrições é expressão como: COLUNA **`OPERADOR`** _VALOR_
+e cada uma das restrições é expressa como: COLUNA **`OPERADOR`** _VALOR_
 
 ou apenas _VALOR_ , com utilização de algum operador implícito, cabendo ao usuário final, apenas digitar o **`OPERADOR`** e _VALOR_ das restrições das colunas visadas.
 

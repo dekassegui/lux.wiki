@@ -4,9 +4,11 @@ Pesquisar numa tabela do DB, de forma grosseira, nada mais é que:
 
 > _**requisitar uma lista de registros da tabela pesquisada, que satisfazem restrições arbitrárias**_
 
-e cada uma das restrições é expressa como: COLUNA **`OPERADOR`** _VALOR_
+e cada uma das restrições é expressa como:
 
-ou apenas _VALOR_ , com utilização de algum operador implícito, cabendo ao usuário final, apenas digitar o **`OPERADOR`** e _VALOR_ das restrições das colunas visadas.
+  COLUNA **`OPERADOR`** _VALOR_
+
+cabendo ao usuário final, digitar o  **`OPERADOR`** , que pode estar implícito e o  _VALOR_  das restrições nas colunas visadas.
 
 ## Lista de operadores nas pesquisas
 
@@ -28,13 +30,13 @@ Este operador usa a função <a href="https://en.wikipedia.org/wiki/Metaphone">M
 
 Exemplos de uso:
 
-  **`SONAT alan cardequi`**  _procura frases contendo palavras que soam semelhante a **alan cardequi** (Allan Kardec)_
+  **`SONAT alan cardequi`**  _procura frases contendo palavras que soam semelhante às palavras em **Allan Kardec**_
 
-  **`SONAT joana angelis`**  _procura frases contendo palavras que soam semelhante a **joana angelis** (Joana de Ângelis)_
+  **`SONAT angelis joana`**  _procura frases contendo palavras que soam semelhante às palavras em **Joana de Ângelis**_
 
 ### **SONDX**
 
-Como o anterior, porém usando a função <a href="https://en.wikipedia.org/wiki/Soundex">SOUNDEX</a> que retorna a _chave fonética_ de palavra argumento no idioma Inglês dos Estados Unidos.
+Como o anterior, porém usando a função <a href="https://en.wikipedia.org/wiki/Soundex">SOUNDEX</a> que retorna a _chave fonética_ de palavra argumento no Inglês dos Estados Unidos.
 
 ### **GLOB**
 
@@ -49,7 +51,7 @@ Exemplos de uso:
 ### **LIKE**
 
 Para pesquisar registros cujos valores da(s) coluna(s) seguem um padrão <a href="http://www.w3resource.com/sql/wildcards-like-operator/wildcards-like-operator.php">LIKE</a> arbitrário ou alternativamente, apenas o padrão procurado, usando wildcards característicos **`[% _]`**.  
-Observação: Este operador é indiferente ao uso de letras maiúsculas e minúsculas.
+Este operador, padrão do SQL, é indiferente ao uso de letras maiúsculas e minúsculas.
 
 Exemplos de uso:
 

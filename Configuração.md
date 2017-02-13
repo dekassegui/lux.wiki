@@ -5,7 +5,7 @@
 Esse registro, _que somente pode ser editado_, tem apenas três colunas:
 * **`pendências`**: número máximo de empréstimos concedidos a cada leitor,
 * **`prazo`**: número máximo de dias, _a priori_, para cada empréstimo concedido,
-* **`weekdays`**: **<span title="máscara de bits">BITMASK</span>** dos dias da semana, _iniciada no domingo_, com atendimento ao público,
+* **`weekdays`**: **<u title="representação de conjunto ordenado num inteiro">BITMASK</u>** dos dias da semana, _iniciada no domingo_, com atendimento ao público,
 
 que são convenientemente editadas via interface minimalista, também incumbente da validação.
 
@@ -15,5 +15,8 @@ As colunas **`prazo`** e **`weekdays`** tem influencia direta no cálculo da **`
 
 **`data limite de devolução = data de empréstimo + prazo`**
 
-pois se essa data cair num dia da semana em que não há atendimento ao público ou num feriado, então recalcula uma nova data, _via <span title="algoritmo de força bruta">heurística</span>_, em que seja possível a devolução.
-Portanto, o **`prazo efetivo`** pode ser maior que o **`prazo`** _a priori_ e o recálculo invalida as justificativas de atraso porque a data de devolução era inadequada.
+pois se essa data cair num dia da semana em que não há atendimento ao público ou num feriado, então recalcula uma nova data, _via <u title="algoritmo de força bruta">heurística</u>_, em que seja possível a devolução.
+
+Portanto, o **`prazo efetivo`** pode ser maior que o **`prazo`** _a priori_ e o recálculo invalida eventuais justificativas de atraso porque a data de devolução era inadequada.
+
+Nota: Vide [cálculo de feriados](https://gist.github.com/dekassegui/9b68409623b6b070c1bfcd7044081b14).

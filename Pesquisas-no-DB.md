@@ -12,16 +12,21 @@ cabendo ao usuário final, digitar o  **`OPERADOR`** , que pode estar implícito
 
 ## Lista de operadores nas pesquisas
 
-### **REGEX** [**REGEXP** | **MATCH** | **MATCHES** | **IREGEX** | **IREGEXP** | **IMATCH** | **IMATCHES**]
+### **REGEX**
 
-Para pesquisar registros cujos valores da(s) coluna(s) seguem um padrão <span title="Perl Compatible Regular Expression"><u>PCRE</u></span> arbitrário. Quando o operador for prefixado pelo caractere **I**, realizará o mesmo procedimento ignorando o uso de maiúsculas e minúsculas nos valores das colunas pesquisadas.  
-Este operador somente está disponível nas interfaces, pois usa a função **_preg_match_** nativa do PHP, documentada em <a href="http://php.net/manual/pt_BR/book.pcre.php">Expressões Regulares Compatíveis com Perl no PHP</a>.
+Para pesquisar registros cujos valores da(s) coluna(s) seguem um padrão <span title="Perl Compatible Regular Expression"><u>PCRE</u></span> arbitrário.
+
+O operador também pode ser invocado por qualquer uma das <u title="nome alternativo, sinônimo">aliases</u>:
+
+   **`REGEXP`** | **`MATCH`** | **`MATCHES`** | **`IREGEX`** | **`IREGEXP`** | **`IMATCH`** | **`IMATCHES`**
+
+que, prefixada pelo caractere **`I`**, realiza o mesmo procedimento, ignorando o uso de maiúsculas e minúsculas nos valores das colunas pesquisadas e somente está disponível nas interfaces, pois usa a função **_preg_match_** nativa do PHP, documentada em <a href="http://php.net/manual/pt_BR/book.pcre.php">Expressões Regulares Compatíveis com Perl no PHP</a>.
 
 Exemplos de uso:
 
   **`REGEX .+Mirame[sz].+`**  _procura frases contendo **Mirames** ou **Miramez** entre outras palavras_
 
-  **`MATCH ^O Livro`** _procura frases iniciadas por **O Livro**_
+  **`IMATCH ^O Livro`** _procura frases iniciadas por **O LIVRO**, indiferente a grafia com letras maiúsculas_...
 
 ### **SONAT**
 

@@ -8,7 +8,7 @@ e cada uma das restrições é expressa como:
 
   COLUNA **`OPERADOR`** _VALOR_
 
-cabendo ao usuário final, digitar o  **`OPERADOR`** , que pode estar implícito e o  _VALOR_  das restrições nas colunas visadas.
+cabendo ao usuário, digitar o  **`OPERADOR`** , que pode estar implícito e o  _VALOR_  das restrições nas colunas visadas.
 
 ## Lista de operadores nas pesquisas
 
@@ -45,7 +45,7 @@ Como o anterior, porém usando a função <a href="https://en.wikipedia.org/wiki
 
 ### **GLOB**
 
-Para pesquisar registros cujos valores da(s) coluna(s) seguem um padrão <a href="https://pt.wikipedia.org/wiki/Glob_(programa%C3%A7%C3%A3o)">GLOB</a> arbitrário ou alternativamente, apenas o padrão procurado, usando wildcards característicos **`[* ?]`** e classes de caracteres.
+Para pesquisar registros cujos valores da(s) coluna(s) seguem um padrão <a href="https://pt.wikipedia.org/wiki/Glob_(programa%C3%A7%C3%A3o)">GLOB</a> arbitrário ou alternativamente, apenas o padrão procurado usando <u title="caracteres coringa">wildcards</u> característicos **`[* ?]`** e classes de caracteres.
 
 Exemplos de uso:
 
@@ -55,7 +55,7 @@ Exemplos de uso:
 
 ### **LIKE**
 
-Para pesquisar registros cujos valores da(s) coluna(s) seguem um padrão <a href="http://www.w3resource.com/sql/wildcards-like-operator/wildcards-like-operator.php">LIKE</a> arbitrário ou alternativamente, apenas o padrão procurado, usando wildcards característicos **`[% _]`**.  
+Para pesquisar registros cujos valores da(s) coluna(s) seguem um padrão <a href="http://www.w3resource.com/sql/wildcards-like-operator/wildcards-like-operator.php">LIKE</a> arbitrário ou alternativamente apenas o padrão procurado, usando <u title="caracteres coringa">wildcards</u> característicos **`[% _]`**.  
 Este operador, padrão do SQL, é indiferente ao uso de letras maiúsculas e minúsculas.
 
 Exemplos de uso:
@@ -70,11 +70,13 @@ Para pesquisar registros cujo valor da coluna faz parte da lista implícita de p
 
   **`IN Allan, Chico, Divaldo, André`**
 
-### **NULL** [**ISNULL**], **NOTNULL**
+### **NULL**
 
-Para pesquisar registros cujo "conteúdo" da coluna é **nulo** ou **não nulo**, observado que:
-* **nulo** não equivale a **sequência de 1+ espaços em branco**.
-* **nulo** é <u>ausência de conteúdo</u>, o vazio no sentido de: <u>coluna não preenchida</u>.
+Para pesquisar registros cujo "conteúdo" da coluna é **nulo**, tal que:
+* **nulo** não equivale a **sequência de 1+ espaços em branco**, **nulo** é <u>ausência de conteúdo</u>, o vazio no sentido de: <u>coluna não preenchida</u>.
+* O <u title="nome alternativo, sinônimo">alias</u> de **`NULL`** é **`ISNULL`**.
+* O operador complementar de **`NULL`** é **`NOTNULL`** , para pesquisar registros cujo "conteúdo" da coluna é **não nulo**.
+* Tanto **`NULL`** como **`NOTNULL`** dispensam _VALOR_ , basta digitá-los.
 
 ### IS
 
@@ -98,7 +100,7 @@ Para pesquisar registro(s) comparando valor da coluna e argumento, com um dos op
 
   **`> 31-12-2016`**  _procura registros cujo valor da coluna (alguma data) é posterior a 31 de dezembro de 2016_
 
-  **`<= 01-11-2016`**  _procura registros cujo valor da coluna (alguma data) é anterior (inclusive) a 1 de novembro de 2016_
+  **`<= 01-11-2016`**  _procura registros cujo valor da coluna (alguma data) é anterior inclusive a 1 de novembro de 2016_
 
 ## Observações
 * Os nomes dos operadores estão grafados com letras maiúsculas, mas pode-se usar letras minúsculas e até misturar seu uso.

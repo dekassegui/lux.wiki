@@ -7,7 +7,7 @@ Esse registro, _que somente pode ser editado_, tem apenas três colunas:
 * **`prazo`**: número máximo de dias, _a priori_, para cada empréstimo concedido,
 * **`weekdays`**: **<u title="representação de conjunto ordenado como número inteiro">BITMASK</u>** dos dias da semana, _iniciada no domingo_, com atendimento ao público,
 
-que são convenientemente editadas via interface minimalista, também incumbente da validação.
+que são facilmente editadas via interface, com validação dos valores modificados.
 
 <img src="https://github.com/dekassegui/lux/blob/dekassegui-raw/config.png" alt="UI da configuração de empréstimos" width="350">
 
@@ -15,8 +15,8 @@ As colunas **`prazo`** e **`weekdays`** influem diretamente no cálculo da **`da
 
 **`data limite de devolução = data de empréstimo + prazo`**
 
-pois, se essa data cair num dia da semana em que não há atendimento ao público ou num feriado, então recalcula uma nova data, _via <u title="algoritmo de força bruta">heurística</u>_, em que seja possível a devolução.
+pois, se essa data cair num dia da semana em que não há atendimento ao público ou num feriado, então recalcula a data, _via <u title="algoritmo de força bruta">heurística</u>_, em que seja possível a devolução.
 
 Portanto, o **`prazo efetivo`** pode ser maior que o **`prazo`** _a priori_ e o recálculo invalida eventuais justificativas de atraso porque a data de devolução era inadequada.
 
-Sugestão: Veja também [cálculo de feriados](https://gist.github.com/dekassegui/9b68409623b6b070c1bfcd7044081b14).
+Sugestão: Veja também [cálculo de feriados](https://github.com/dekassegui/lux/blob/master/datum/feriados.sql).

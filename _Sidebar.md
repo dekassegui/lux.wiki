@@ -1,0 +1,11 @@
+### Operadores
+* [REGEX](https://github.com/dekassegui/lux/wiki/Pesquisas-no-DB#regex)
+* [SONAT](https://github.com/dekassegui/lux/wiki/Pesquisas-no-DB#sonat)
+* [SONDX](https://github.com/dekassegui/lux/wiki/Pesquisas-no-DB#sondx)
+* [GLOB](https://github.com/dekassegui/lux/wiki/Pesquisas-no-DB#glob)
+* [LIKE](https://github.com/dekassegui/lux/wiki/Pesquisas-no-DB#glob)
+* [IN](https://github.com/dekassegui/lux/wiki/Pesquisas-no-DB#in)
+* [NULL](https://github.com/dekassegui/lux/wiki/Pesquisas-no-DB#null)
+* [IS](https://github.com/dekassegui/lux/wiki/Pesquisas-no-DB#is)
+* [NOT](https://github.com/dekassegui/lux/wiki/Pesquisas-no-DB#not)
+* [Operadores binários](https://github.com/dekassegui/lux/wiki/Pesquisas-no-DB#operadores-l%C3%B3gicos-bin%C3%A1rios)

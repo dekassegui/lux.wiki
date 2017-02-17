@@ -1,5 +1,5 @@
 ### Operadores
-* [REGEX](https://github.com/dekassegui/lux/wiki/Pesquisas-no-DB#regex)
+* [REGEX](wiki/Pesquisas-no-DB#regex)
 * [SONAT](https://github.com/dekassegui/lux/wiki/Pesquisas-no-DB#sonat)
 * [SONDX](https://github.com/dekassegui/lux/wiki/Pesquisas-no-DB#sondx)
 * [GLOB](https://github.com/dekassegui/lux/wiki/Pesquisas-no-DB#glob)

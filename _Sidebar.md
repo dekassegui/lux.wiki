@@ -3,7 +3,7 @@
 * [SONAT](wiki/Pesquisas-no-DB#sonat)
 * [SONDX](wiki/Pesquisas-no-DB#sondx)
 * [GLOB](wiki/Pesquisas-no-DB#glob)
-* [LIKE](wiki/Pesquisas-no-DB#glob)
+* [LIKE](wiki/Pesquisas-no-DB#like)
 * [IN](wiki/Pesquisas-no-DB#in)
 * [NULL](wiki/Pesquisas-no-DB#null)
 * [IS](wiki/Pesquisas-no-DB#is)

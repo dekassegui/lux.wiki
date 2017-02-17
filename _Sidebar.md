@@ -1,4 +1,4 @@
-### Operadores
+### Operadores nas pesquisas
 * [REGEX](wiki/Pesquisas-no-DB#regex)
 * [SONAT](wiki/Pesquisas-no-DB#sonat)
 * [SONDX](wiki/Pesquisas-no-DB#sondx)

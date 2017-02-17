@@ -92,7 +92,9 @@ Negação lógica de expressão que deve ser declarado antes dos demais operador
 
 ### Operadores lógicos binários
 
-Para pesquisar registro(s) comparando valor da coluna e argumento, com um dos operadores: **`< <= == >= > != <> === !==`** com valor default **`==`** se nenhum operador for declarado, por exemplo:  
+Para pesquisar registro(s) comparando valor da coluna e argumento, com um dos operadores: **`< <= == >= > !=`** com valor default **`==`** se nenhum operador for declarado.
+
+Exemplos de uso:
 
   **`== Chico Xavier`**  _procura registro cujo valor da coluna é exatamente igual a **Chico Xavier**_
 

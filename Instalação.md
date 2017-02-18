@@ -37,4 +37,6 @@ Nota: Recomendamos que adicione os endereços das páginas aos _favoritos_ do se
 
 As recomendações acima não são exclusivas para o LUX e valem para qualquer web-app com funcionamento local.
 
-Se o teu servidor HTTPD não for o **_Apache_**, consulte o manual do aplicativo para garantir que os módulos do PHP estarão disponíveis a tempo de atendimento. O **_LighTTPD_** por exemplo, precisa de configuração explícita desses módulos, portanto siga a recomendação.
+Se o teu servidor HTTPD não for o Apache, consulte o manual do aplicativo para garantir que os módulos do PHP estarão disponíveis a tempo de atendimento. O LighTTPD por exemplo, precisa de configuração explícita desses módulos, portanto siga a recomendação.
+
+Sugestão: Instale NGINX + PHP conforme descrito em [How To Install Linux, Nginx, MySQL, PHP (LEMP) Stack on Debian 7](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-on-debian-7). A combinação tem baixo "overhead" com excelente desempenho e é fácil de configurar.

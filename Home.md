@@ -8,6 +8,6 @@ O projeto é bem recente, está em pleno desenvolvimento, mas já funciona como 
 * cálculo de datas conforme dias de atividade da biblioteca e feriados
 * pesquisa de texto baseada na similaridade fonética de palavras, expressões regulares, etc.
 
-e outros recursos serão implementados, conforme necessidade.
+e outros serão implementados, conforme necessidade.
 
 Seja paciente, pois "o que for possível será feito para o benefício de todos".

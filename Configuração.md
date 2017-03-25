@@ -1,4 +1,4 @@
-#Configuração dos Empréstimos
+# Configuração dos Empréstimos
 
 > Configuração dos empréstimos é parte da **política de empréstimos da biblioteca em termos numéricos**, armazenada como único registro em sua tabela.
 
@@ -9,7 +9,7 @@ Esse registro, _que somente pode ser editado_, tem apenas três colunas:
 
 que são facilmente editadas via <a href="https://github.com/dekassegui/lux/blob/master/config.html" title="interface ao usuário para configuração de empréstimos">UI da configuração de empréstimos</a> com validação dos valores modificados.
 
-<img src="https://github.com/dekassegui/lux/blob/dekassegui-raw/config.png" alt="UI da configuração de empréstimos" width="350" title="UI da configuração de empréstimos">
+<img src="https://github.com/dekassegui/lux/blob/dekassegui-raw/config.png" alt="UI da configuração de empréstimos" width="350" title="UI da configuração de empréstimos" vspace="20" hspace="100">
 
 As colunas **`prazo`** e **`weekdays`** influem diretamente no cálculo da **`data limite de devolução`**, tal que:
 

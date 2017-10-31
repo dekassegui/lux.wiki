@@ -19,4 +19,4 @@ pois, se essa data cair num dia da semana em que não há atendimento ao públic
 
 Portanto, o **`prazo efetivo`** pode ser maior que o **`prazo`** _a priori_ e o recálculo invalida eventuais justificativas de atraso porque a data de devolução era inadequada.
 
-Observação: _Detalhes técnicos em_ [cálculo de feriados](https://github.com/dekassegui/lux/blob/master/datum/feriados.sql) _e seu uso no_ [cálculo automático da data limite de devolução](https://github.com/dekassegui/lux/blob/master/datum/criaDB.sql#L680).
+Observação: _Detalhes técnicos em_ [cálculo de feriados](https://gist.github.com/dekassegui/9b68409623b6b070c1bfcd7044081b14) _e seu uso no cálculo automático da data limite de devolução.
